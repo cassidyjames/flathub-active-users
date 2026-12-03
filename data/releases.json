@@ -1166,9 +1166,14 @@
         "date": "2026-11-30",
         "point": 5,
         "version": "26.08.5"
+      },
+      {
+        "date": "2026-12-02",
+        "point": 6,
+        "version": "26.08.6"
       }
     ]
   },
-  "generated_at": "2026-12-02T02:27:39.282117+00:00",
+  "generated_at": "2026-12-03T07:19:09.031893+00:00",
   "source": "https://gitlab.com/freedesktop-sdk/freedesktop-sdk/-/tags"
 }

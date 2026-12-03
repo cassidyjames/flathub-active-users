@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:27:39.536552+00:00",
+  "generated_at": "2026-12-03T07:19:09.274074+00:00",
   "trailing_days": 180,
   "refs": [
     "org.freedesktop.Platform.GL.default",
@@ -2634,6 +2634,19 @@
     },
     {
       "date": "2026-11-30",
+      "active_users": 5218489,
+      "kind": "updates",
+      "ref": "org.freedesktop.Platform.GL.default",
+      "branch": "25.08",
+      "release": "25.08.17",
+      "tag_date": "2026-09-15",
+      "window_start": "2026-09-15",
+      "window_end": "2026-10-13",
+      "window_days": 28,
+      "days_with_data": 28
+    },
+    {
+      "date": "2026-12-02",
       "active_users": 5218489,
       "kind": "updates",
       "ref": "org.freedesktop.Platform.GL.default",
@@ -7807,6 +7820,32 @@
       "window_end": "2026-11-30",
       "window_days": 35,
       "days_with_data": 35
+    },
+    {
+      "date": "2026-12-02",
+      "active_users": 961010,
+      "kind": "updates",
+      "ref": "org.freedesktop.Platform",
+      "branch": "26.08",
+      "release": "26.08.5",
+      "tag_date": "2026-11-30",
+      "window_start": "2026-11-30",
+      "window_end": "2026-12-02",
+      "window_days": 2,
+      "days_with_data": 2
+    },
+    {
+      "date": "2026-12-02",
+      "active_users": 1211209,
+      "kind": "updates",
+      "ref": "org.freedesktop.Platform.GL.default",
+      "branch": "26.08",
+      "release": "26.08.5",
+      "tag_date": "2026-11-30",
+      "window_start": "2026-11-30",
+      "window_end": "2026-12-02",
+      "window_days": 2,
+      "days_with_data": 2
     }
   ]
 }
